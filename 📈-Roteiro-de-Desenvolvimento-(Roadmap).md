@@ -14,4 +14,4 @@
 - [ ] Notificações de cotação personalizada
 - [ ] Dark mode e responsividade aprimorada
 
-Contribuições são bem-vindas! 📬
+Contribuições são bem-vindas! Veja a aba [Contribuindo](./Contribuindo) 📬
